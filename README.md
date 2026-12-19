@@ -14,7 +14,7 @@
 
 Ну вот, и всё теперь добавим немного приправы сделаем шары вместо труб.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 2 - The version with smooth trajectories) | Babylon.js Playground](https://playground.babylonjs.com/#0OZWBB#1)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 2 - The version with smooth trajectories) | Babylon.js Playground](https://playground.babylonjs.com/#0OZWBB#2)
 
 Немого перца ввиде линий а не шаров.
 
