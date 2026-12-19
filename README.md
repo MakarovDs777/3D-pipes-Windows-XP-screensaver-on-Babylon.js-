@@ -26,4 +26,4 @@
 
 И внести финиальный штрих.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 5 - FINAL version) | Babylon.js Playground](https://playground.babylonjs.com/#8J4PZH#2)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 5 - FINAL version) | Babylon.js Playground](https://playground.babylonjs.com/#8J4PZH#6)
