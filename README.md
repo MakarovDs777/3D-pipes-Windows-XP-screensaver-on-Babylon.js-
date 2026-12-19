@@ -10,7 +10,7 @@
 
 Теперь на месте смены траектории трубы сделаем генерацию шаров.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 1 - Full version) | Babylon.js Playground](https://playground.babylonjs.com/#X6ROZA#2)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 1 - Full version) | Babylon.js Playground](https://playground.babylonjs.com/#X6ROZA#3)
 
 Ну вот, и всё теперь добавим немного приправы сделаем шары вместо труб.
 
