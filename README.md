@@ -22,7 +22,7 @@
 
 Бесконченая процедурная генеарция отрезков линий.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 4 - Infinitely generated smooth line segments) | Babylon.js Playground](https://playground.babylonjs.com/#J50EHF#0)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 4 - Infinitely generated smooth line segments) | Babylon.js Playground](https://playground.babylonjs.com/#J50EHF#1)
 
 И внести финиальный штрих.
 
