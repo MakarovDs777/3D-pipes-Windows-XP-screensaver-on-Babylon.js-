@@ -18,7 +18,7 @@
 
 Немого перца ввиде линий а не шаров.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 3 - A version of static multicolored lines) | Babylon.js Playground](https://playground.babylonjs.com/#YQLR1J#1)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 3 - A version of static multicolored lines) | Babylon.js Playground](https://playground.babylonjs.com/#YQLR1J#2)
 
 Бесконченая процедурная генеарция отрезков линий.
 
