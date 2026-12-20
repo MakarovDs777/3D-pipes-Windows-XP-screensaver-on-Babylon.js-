@@ -1,4 +1,4 @@
-# 3D-pipes-Windows-XP-screensaver-on-Babylon.js-
+# 3D-pipes-Windows-XP-screensaver-on-Babylon.js
 
 Сначала создадим трубы.
 
