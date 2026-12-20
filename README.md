@@ -2,7 +2,7 @@
 
 Сначала создадим трубы.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 0 - Strange pipes) | Babylon.js Playground](https://playground.babylonjs.com/#BWDZIS#1)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 0 - Strange pipes) | Babylon.js Playground](https://playground.babylonjs.com/#BWDZIS#2)
 
 Затем добавим траеткорию к этим трубам.
 
