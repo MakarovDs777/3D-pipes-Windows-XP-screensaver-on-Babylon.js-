@@ -6,7 +6,7 @@
 
 Затем добавим траеткорию к этим трубам.
 
-[3D pipes Windows XP screensaver on Babylon.js! (Version 0 - Curved pipe strips) | Babylon.js Playground](https://playground.babylonjs.com/#BKMJCC#2)
+[3D pipes Windows XP screensaver on Babylon.js! (Version 0 - Curved pipe strips) | Babylon.js Playground](https://playground.babylonjs.com/#BKMJCC#3)
 
 Теперь на месте смены траектории трубы сделаем генерацию шаров.
 
