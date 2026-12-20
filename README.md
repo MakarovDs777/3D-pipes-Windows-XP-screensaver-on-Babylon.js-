@@ -27,3 +27,7 @@
 И внести финиальный штрих.
 
 [3D pipes Windows XP screensaver on Babylon.js! (Version 5 - FINAL version) | Babylon.js Playground](https://playground.babylonjs.com/#8J4PZH#6)
+
+Добавь кнопку которая скачивает OBJ из первой версии.
+
+[3D pipes Windows XP screensaver on Babylon.js! (Version 6 - The first version + Download OBJ button) | Babylon.js Playground](https://playground.babylonjs.com/#7SZ1BA)
